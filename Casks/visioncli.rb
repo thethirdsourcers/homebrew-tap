@@ -2,8 +2,8 @@
 # `homebrew` job writes this file into the tap with the new version and the .dmg's sha256 (packaging/homebrew/README.md).
 #   brew install --cask thethirdsourcers/tap/visioncli
 cask "visioncli" do
-  version "0.12.0"
-  sha256 "eaa6e758dbd17f3d0c725c5bedc361a1e998d1bd621092d773416b00cd7e0ce0"
+  version "0.13.0"
+  sha256 "45f8e56f8b4e69098e7d3e07916306312ff6eb64f1d15a4430ed34347a5ef651"
 
   url "https://github.com/thethirdsourcers/visioncli/releases/download/v#{version}/VisionCLI-#{version}-macos.dmg"
   name "VisionCLI"
